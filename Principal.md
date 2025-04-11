@@ -72,8 +72,17 @@ Se han realizado pruebas básicas de funcionalidad en entorno local, cubriendo:
 ## 🤝 Contribuciones
 Este proyecto fue desarrollado como parte del curso académico. Sin embargo, cualquier sugerencia o pull request es bienvenida.
 
+## 👥 Equipo de Desarrollo
+
+Desarrollador: Jorge Armando Martínez Ponce
+
+Institución educativa: Universidad TecMilenio
+
+Profesor revisor: José Alfredo Jiménez Hernández
+
 ## 📄 Licencia
-MIT License
+
+Este proyecto se encuentra bajo la licencia MIT. Consulta el archivo LICENSE para más detalles.
 
 
 
